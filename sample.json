@@ -1,0 +1,3 @@
+[
+  {"file":"main.go","line":10,"code":"ERR001","message":"unused variable"}
+]
